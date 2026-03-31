@@ -8,7 +8,7 @@
 
 <input type="number" id="p" placeholder="Principal">
 <input type="number" id="r" placeholder="Rate">
-<input type="number" id="t" placeholder="Time">
+<input type="number" id="t" placeholder="Time"> 
 
 <button onclick="calc()">Calculate</button>
 
